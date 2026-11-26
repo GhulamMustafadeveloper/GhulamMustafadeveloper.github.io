@@ -14,6 +14,28 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* About section photo layout (kept here so it works with any cached stylesheet) */
+    .tile-clock { grid-column: span 2; grid-row: auto; }
+    .tile-now, .tile-stack { grid-column: span 2; }
+    .tile-photo { grid-column: span 2; grid-row: span 2; padding: 0; min-height: 340px; position: relative; overflow: hidden; }
+    .tile-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; display: block; transition: transform 1.2s cubic-bezier(.22,1,.36,1); }
+    .tile-photo:hover img { transform: scale(1.04); }
+    .tile-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(0,0,0,.75)); pointer-events: none; }
+    .photo-cap { position: absolute; left: 22px; right: 22px; bottom: 20px; z-index: 2; display: flex; flex-direction: column; color: #fff; }
+    .photo-name { font-size: 1.15rem; font-weight: 500; letter-spacing: -0.02em; }
+    .photo-cap .mono { color: rgba(255,255,255,.75); }
+    @media (max-width: 1080px) {
+      .tile-bio { grid-column: span 6; grid-row: auto; }
+      .tile-photo { grid-column: span 3; grid-row: span 2; }
+      .tile-clock, .tile-now { grid-column: span 3; }
+      .tile-stack { grid-column: span 6; }
+    }
+    @media (max-width: 640px) {
+      .tile-bio, .tile-clock, .tile-now, .tile-stack, .tile-photo { grid-column: auto; }
+      .tile-photo { grid-row: auto; aspect-ratio: 1 / 1; min-height: 0; }
+    }
+  </style>
 </head>
 <body>
 
@@ -65,7 +87,6 @@
       <canvas id="heroCanvas" aria-hidden="true"></canvas>
       <div class="wrap hero-content">
         <div class="status-pill">
-          <img class="pill-avatar" src="ghulam-avatar.jpg" alt="" width="22" height="22">
           <span class="pulse"></span>
           <span>Founder, Ecomists · Taking on new projects</span>
         </div>
