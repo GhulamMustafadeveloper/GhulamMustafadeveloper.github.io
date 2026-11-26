@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ghulam Mustafa | Shopify Developer & CRO Consultant</title>
+  <meta name="description" content="Ghulam Mustafa: Shopify developer and conversion optimization consultant from Karachi, Pakistan. Custom Liquid sections, store audits and web builds.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Ghulam Mustafa | Shopify Developer & CRO Consultant">
+  <meta property="og:description" content="I build Shopify stores that sell. Custom development, CRO audits and web builds.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a0a0a'/><text x='50%' y='56%' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23d4ff3f'>GM</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-name">Ghulam<span style="color:var(--accent)">.</span></span>
+      <span class="loader-count mono" id="loaderCount">0</span>
+    </div>
+    <div class="loader-bar"><span id="loaderBar"></span></div>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark">GM</span>
+        <span class="brand-text">Ghulam Mustafa</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-tools">
+        <button class="kbd-btn" id="openPalette" aria-label="Open command menu">
+          <span class="mono">⌘K</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" aria-label="Switch colour theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+        </button>
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="wrap hero-content">
+        <div class="status-pill">
+          <span class="pulse"></span>
+          <span>Founder, Ecomists · Taking on new projects</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="line"><span>I build Shopify</span></span>
+          <span class="line"><span>stores that <em class="serif">actually</em></span></span>
+          <span class="line"><span><em class="serif accent" id="rotator">sell.</em></span></span>
+        </h1>
+        <div class="hero-bottom">
+          <p class="hero-lead">
+            Shopify developer &amp; conversion consultant based in Karachi.
+            I write custom Liquid, fix what's broken, and audit stores to find
+            the friction that costs sales.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary magnetic"><span>See selected work</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost magnetic"><span>Start a project</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-meta wrap mono">
+        <span>Based in Karachi, PK</span>
+        <span class="hide-sm">Shopify · CRO · Front-end</span>
+        <span>Scroll ↓</span>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Shopify Liquid</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Conversion Optimization</span><i>✦</i><span>React</span><i>✦</i><span>UX Audits</span><i>✦</i><span>Alpine.js</span><i>✦</i><span>Metafields</span><i>✦</i><span>Supabase</span><i>✦</i><span>Responsive Design</span><i>✦</i>
+        <span>Shopify Liquid</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Conversion Optimization</span><i>✦</i><span>React</span><i>✦</i><span>UX Audits</span><i>✦</i><span>Alpine.js</span><i>✦</i><span>Metafields</span><i>✦</i><span>Supabase</span><i>✦</i><span>Responsive Design</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ABOUT / BENTO -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow mono">(01) About</span>
+          <h2 class="split">Part developer, part <em class="serif">store strategist.</em></h2>
+        </div>
+
+        <div class="bento">
+          <article class="tile tile-bio reveal">
+            <p class="tile-label mono">Who I am</p>
+            <p class="bio-text">
+              I'm Ghulam, founder of <strong>Ecomists</strong>, a Shopify and ecommerce agency, and builder of the Shopify app
+              <strong>PopWise</strong>. I write custom theme code and audit stores to find out why visitors leave without buying.
+            </p>
+            <p class="bio-text muted">
+              I'm also in my 7th semester at Iqra University, Karachi.
+            </p>
+          </article>
+
+          <article class="tile tile-clock reveal">
+            <p class="tile-label mono">Local time</p>
+            <div class="clock" id="clock">--:--</div>
+            <p class="muted small">Karachi, Pakistan · UTC+5</p>
+            <div class="globe" aria-hidden="true">
+              <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-opacity=".25"/><ellipse cx="60" cy="60" rx="24" ry="54" fill="none" stroke="currentColor" stroke-opacity=".25"/><ellipse cx="60" cy="60" rx="44" ry="54" fill="none" stroke="currentColor" stroke-opacity=".15"/><path d="M6 60h108M14 32h92M14 88h92" stroke="currentColor" stroke-opacity=".2" fill="none"/><circle cx="78" cy="48" r="4" class="globe-dot"/></svg>
+            </div>
+          </article>
+
+          <article class="tile tile-now reveal">
+            <p class="tile-label mono">Currently</p>
+            <ul class="now-list">
+              <li><span class="dot"></span>Running Ecomists, my Shopify agency</li>
+              <li><span class="dot"></span>Preparing PopWise for the Shopify App Store</li>
+              <li><span class="dot"></span>Taking on new Shopify &amp; CRO projects</li>
+              <li><span class="dot"></span>7th semester, Iqra University</li>
+            </ul>
+          </article>
+
+          <article class="tile tile-stack reveal">
+            <p class="tile-label mono">Toolbox</p>
+            <div class="stack-groups">
+              <div><h4>Build</h4><p>HTML · CSS · JavaScript · React · Alpine.js · Liquid</p></div>
+              <div><h4>Shopify</h4><p>Theme sections · Metafields · Custom PDPs · Email templates · Apps</p></div>
+              <div><h4>Grow</h4><p>CRO audits · UX reviews · Competitor research · SEO</p></div>
+              <div><h4>Tools</h4><p>Git · VS Code · Figma · Supabase · Analytics</p></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section-tight" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow mono">(02) Services</span>
+          <h2 class="split">What I can do <em class="serif">for you.</em></h2>
+        </div>
+        <div class="services">
+          <details class="service reveal" open>
+            <summary><span class="s-num mono">01</span><span class="s-title">Shopify development</span><span class="s-icon">+</span></summary>
+            <div class="s-body">
+              <p>Custom sections and blocks written in Liquid, built so the merchant can edit them in the theme editor. Product pages, sliders, editorial layouts, metafield-driven content and order emails.</p>
+              <div class="chips"><span>Liquid</span><span>Sections</span><span>Metafields</span><span>Vanilla JS</span></div>
+            </div>
+          </details>
+          <details class="service reveal">
+            <summary><span class="s-num mono">02</span><span class="s-title">Conversion &amp; UX audits</span><span class="s-icon">+</span></summary>
+            <div class="s-body">
+              <p>A clear, prioritised report on what is stopping visitors from buying: navigation, product pages, trust signals, mobile layout and checkout. Quick wins come first, so results show up fast.</p>
+              <div class="chips"><span>CRO</span><span>Mobile UX</span><span>Reporting</span></div>
+            </div>
+          </details>
+          <details class="service reveal">
+            <summary><span class="s-num mono">03</span><span class="s-title">Fixes &amp; debugging</span><span class="s-icon">+</span></summary>
+            <div class="s-body">
+              <p>Broken sliders, scripts that stopped working after an app update, layouts that fall apart on mobile. I find the root cause rather than covering it up.</p>
+              <div class="chips"><span>Debugging</span><span>Performance</span><span>Cross-device</span></div>
+            </div>
+          </details>
+          <details class="service reveal">
+            <summary><span class="s-num mono">04</span><span class="s-title">Web planning &amp; builds</span><span class="s-icon">+</span></summary>
+            <div class="s-body">
+              <p>For bigger projects I plan the architecture first: what to build now, what to build later, and how it all connects. Then I build it in phases.</p>
+              <div class="chips"><span>Architecture</span><span>Web apps</span><span>Landing pages</span></div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head row">
+          <div>
+            <span class="eyebrow mono">(03) Selected work</span>
+            <h2 class="split">Products &amp; <em class="serif">client work.</em></h2>
+          </div>
+          <div class="filters" role="tablist" aria-label="Filter projects">
+            <button class="filter is-active" data-filter="all">All</button>
+            <button class="filter" data-filter="product">My products</button>
+            <button class="filter" data-filter="cro">CRO audits</button>
+            <button class="filter" data-filter="dev">Shopify dev</button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="workGrid">
+
+          <article class="work-card reveal span-2" data-cat="product" data-id="popwise" tabindex="0">
+            <div class="work-visual v-pop">
+              <div class="pop-store">
+                <div class="mb-bar"><i></i><i></i><i></i></div>
+                <div class="pop-body">
+                  <span class="pl w1"></span><span class="pl w2"></span>
+                  <div class="pop-grid"><i></i><i></i><i></i></div>
+                </div>
+                <div class="pop-toast">
+                  <span class="pop-ic">✦</span>
+                  <span><b>PopWise</b><small>Smart pop-up, shown at the right moment</small></span>
+                </div>
+              </div>
+            </div>
+            <div class="work-info">
+              <div class="work-tags mono"><span>Shopify app</span><span>Coming soon</span></div>
+              <h3>PopWise</h3>
+              <p>My own Shopify app, built end to end and getting ready for the Shopify App Store.</p>
+            </div>
+            <span class="work-arrow">↗</span>
+          </article>
+
+          <article class="work-card reveal" data-cat="product" data-id="amort" tabindex="0">
+            <div class="work-visual v-amort">
+              <svg viewBox="0 0 400 180" preserveAspectRatio="none" class="amort-svg">
+                <defs>
+                  <linearGradient id="gA" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".55"/><stop offset="1" stop-color="var(--accent)" stop-opacity="0"/></linearGradient>
+                </defs>
+                <path d="M0 20 C80 26 160 45 240 85 S360 160 400 175 L400 180 L0 180Z" fill="url(#gA)"/>
+                <path d="M0 20 C80 26 160 45 240 85 S360 160 400 175" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+                <path d="M0 175 C120 168 220 140 300 90 S380 30 400 22" fill="none" stroke="var(--text)" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="5 5"/>
+              </svg>
+              <div class="amort-chip mono">$1,491.15 / mo</div>
+            </div>
+            <div class="work-info">
+              <div class="work-tags mono"><span>My product</span><span>Live</span></div>
+              <h3>AmortizationCalculator.pro</h3>
+              <p>A loan calculator I designed, built and grow myself.</p>
+            </div>
+            <span class="work-arrow">↗</span>
+          </article>
+
+          <article class="work-card reveal" data-cat="cro" data-id="hyva" tabindex="0">
+            <div class="work-visual v-rings">
+              <div class="rings">
+                <div class="ring" style="--p:100"><span>UX</span><small class="mono">audit</small></div>
+                <div class="ring" style="--p:100"><span>CRO</span><small class="mono">plan</small></div>
+              </div>
+            </div>
+            <div class="work-info">
+              <div class="work-tags mono"><span>CRO &amp; UX audit</span><span>Wellness</span></div>
+              <h3>Hyva Wellness</h3>
+              <p>A conversion and UX audit for a Shopify brand selling a pregnancy nausea drink mix.</p>
+            </div>
+            <span class="work-arrow">↗</span>
+          </article>
+
+          <article class="work-card reveal" data-cat="cro" data-id="stratos" tabindex="0">
+            <div class="work-visual v-funnel">
+              <div class="funnel">
+                <div class="f-row"><span class="mono">Visit</span><b style="--w:100%"></b></div>
+                <div class="f-row"><span class="mono">Product</span><b style="--w:62%"></b></div>
+                <div class="f-row"><span class="mono">Cart</span><b style="--w:30%"></b></div>
+                <div class="f-row"><span class="mono">Checkout</span><b style="--w:16%"></b></div>
+              </div>
+            </div>
+            <div class="work-info">
+              <div class="work-tags mono"><span>CRO &amp; UX audit</span><span>Wellness</span></div>
+              <h3>Stratos Wellness</h3>
+              <p>A full-funnel review of the store, with every fix ranked by impact.</p>
+            </div>
+            <span class="work-arrow">↗</span>
+          </article>
+
+          <article class="work-card reveal" data-cat="dev" data-id="slider" tabindex="0">
+            <div class="work-visual v-slider">
+              <div class="mock-browser">
+                <div class="mb-bar"><i></i><i></i><i></i></div>
+                <div class="mb-body">
+                  <div class="pdp-slides"><span class="ps a"></span><span class="ps b"></span></div>
+                  <div class="pdp-nav"><span>‹</span><span>›</span></div>
+                  <div class="pdp-swatches"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+            </div>
+            <div class="work-info">
+              <div class="work-tags mono"><span>Shopify</span><span>Liquid + JS</span></div>
+              <h3>Variant-aware product slider</h3>
+              <p>A custom product page section with a two-up slider that follows the selected variant.</p>
+            </div>
+            <span class="work-arrow">↗</span>
+          </article>
+
+          <article class="work-card reveal" data-cat="dev" data-id="b2b" tabindex="0">
+            <div class="work-visual v-lock">
+              <div class="lock-grid">
+                <span></span><span></span><span class="locked"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
+                <span class="locked"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="work-info">
+              <div class="work-tags mono"><span>Shopify B2B</span><span>Access control</span></div>
+              <h3>Gated wholesale storefront</h3>
+              <p>Brand pages behind login walls, so each buyer sees only their own catalogue.</p>
+            </div>
+            <span class="work-arrow">↗</span>
+          </article>
+
+          <article class="work-card reveal span-2" data-cat="dev" data-id="dealposts" tabindex="0">
+            <div class="work-visual v-deal">
+              <div class="deal-card">
+                <span class="deal-badge mono">−30%</span>
+                <span class="deal-line w1"></span><span class="deal-line w2"></span>
+                <span class="deal-price mono">$49 <s>$70</s></span>
+              </div>
+              <div class="deal-card ghost"></div>
+            </div>
+            <div class="work-info">
+              <div class="work-tags mono"><span>Automation</span><span>Supabase</span></div>
+              <h3>Automated deal-post images</h3>
+              <p>Shopify product data turned into branded social graphics with no manual design work.</p>
+            </div>
+            <span class="work-arrow">↗</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE DEMO -->
+    <section class="section demo-section" id="demo">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow mono">(04) Live demo</span>
+          <h2 class="split">Don't take my word for it. <em class="serif">Try it.</em></h2>
+          <p class="section-sub muted">A loan calculator written in plain JavaScript. Drag the sliders and everything updates, including the chart.</p>
+        </div>
+
+        <div class="calc reveal">
+          <div class="calc-inputs">
+            <label class="field">
+              <span class="field-top"><span>Loan amount</span><output id="oAmount" class="mono"></output></span>
+              <input type="range" id="iAmount" min="5000" max="500000" step="5000" value="200000">
+            </label>
+            <label class="field">
+              <span class="field-top"><span>Interest rate (yearly)</span><output id="oRate" class="mono"></output></span>
+              <input type="range" id="iRate" min="1" max="20" step="0.25" value="6.5">
+            </label>
+            <label class="field">
+              <span class="field-top"><span>Term</span><output id="oYears" class="mono"></output></span>
+              <input type="range" id="iYears" min="1" max="30" step="1" value="20">
+            </label>
+            <div class="calc-results">
+              <div><p class="muted small">Monthly payment</p><p class="big mono" id="rMonthly">-</p></div>
+              <div><p class="muted small">Total interest</p><p class="mid mono" id="rInterest">-</p></div>
+              <div><p class="muted small">Total paid</p><p class="mid mono" id="rTotal">-</p></div>
+            </div>
+          </div>
+          <div class="calc-chart">
+            <div class="chart-legend small">
+              <span><i class="lg-a"></i>Remaining balance</span>
+              <span><i class="lg-b"></i>Interest paid so far</span>
+            </div>
+            <svg id="calcChart" viewBox="0 0 600 320" preserveAspectRatio="none" role="img" aria-label="Loan balance over time"></svg>
+            <div class="chart-axis mono small" id="chartAxis"></div>
+            <div class="split-bar" aria-label="Principal versus interest">
+              <span id="barPrincipal"></span><span id="barInterest"></span>
+            </div>
+            <div class="split-legend small muted"><span id="pctPrincipal"></span><span id="pctInterest"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section-tight" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow mono">(05) Experience</span>
+          <h2 class="split">Where I've <em class="serif">been.</em></h2>
+        </div>
+        <div class="xp">
+          <div class="xp-row reveal">
+            <span class="xp-when mono">Present</span>
+            <div><h3>Founder, Ecomists</h3><p class="muted">Shopify &amp; ecommerce agency · Store builds, custom development and CRO</p></div>
+            <span class="xp-tag mono">Agency</span>
+          </div>
+          <div class="xp-row reveal">
+            <span class="xp-when mono">2026</span>
+            <div><h3>Creator, PopWise</h3><p class="muted">Shopify app · Designed and built end to end, App Store launch coming soon</p></div>
+            <span class="xp-tag mono">Product</span>
+          </div>
+          <div class="xp-row reveal">
+            <span class="xp-when mono">Ongoing</span>
+            <div><h3>Shopify Developer &amp; CRO Consultant</h3><p class="muted">Remote · Clients in Pakistan, Europe and the Middle East</p></div>
+            <span class="xp-tag mono">Freelance</span>
+          </div>
+          <div class="xp-row reveal">
+            <span class="xp-when mono">7th semester</span>
+            <div><h3>Iqra University</h3><p class="muted">Karachi, Pakistan</p></div>
+            <span class="xp-tag mono">Education</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <span class="eyebrow mono">(06) Contact</span>
+        <h2 class="contact-title split">Have a store that <em class="serif">should sell more?</em></h2>
+        <div class="contact-grid">
+          <div class="contact-left">
+            <p class="muted">Tell me about your project. I usually reply within a day.</p>
+            <button class="copy-email magnetic" id="copyEmail">
+              <span class="mono" data-email-text>your.email@example.com</span>
+              <span class="copy-label small" id="copyLabel">Copy</span>
+            </button>
+            <div class="socials">
+              <a href="https://www.linkedin.com/in/ghulam-mustafa01/" target="_blank" rel="noopener">LinkedIn ↗</a>
+              <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener" id="githubLink">GitHub ↗</a>
+              <a href="https://wa.me/923072531997" target="_blank" rel="noopener">WhatsApp ↗</a>
+            </div>
+          </div>
+          <form class="form" id="contactForm" novalidate>
+            <div class="form-row">
+              <label class="f"><input type="text" id="fName" placeholder=" " required><span>Your name</span></label>
+              <label class="f"><input type="email" id="fEmail" placeholder=" " required><span>Email</span></label>
+            </div>
+            <div class="budget" role="group" aria-label="Project type">
+              <p class="small muted">What do you need?</p>
+              <div class="pills">
+                <button type="button" class="pill is-on">Shopify dev</button>
+                <button type="button" class="pill">CRO audit</button>
+                <button type="button" class="pill">Bug fix</button>
+                <button type="button" class="pill">Something else</button>
+              </div>
+            </div>
+            <label class="f"><textarea id="fMsg" rows="4" placeholder=" " required></textarea><span>Tell me about the project</span></label>
+            <button type="submit" class="btn btn-primary magnetic"><span>Send message</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="form-status small" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="footer-big" id="footerBig" aria-hidden="true"><span class="wm-word">Ghulam</span><span class="wm-dot"></span></p>
+      <div class="footer-row small muted">
+        <span>© <span id="year"></span> Ghulam Mustafa. All rights reserved.</span>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="https://www.linkedin.com/in/ghulam-mustafa01/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener" class="js-github">GitHub</a>
+          <a href="#top">Back to top ↑</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case study modal -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close aria-label="Close">✕</button>
+      <p class="mono small accent-text" id="mTag"></p>
+      <h3 id="mTitle"></h3>
+      <p class="m-summary muted" id="mSummary"></p>
+      <div class="m-grid">
+        <div><h4 class="mono">The problem</h4><p id="mProblem"></p></div>
+        <div><h4 class="mono">My approach</h4><p id="mApproach"></p></div>
+        <div><h4 class="mono">The result</h4><p id="mResult"></p></div>
+      </div>
+      <div class="chips" id="mStack"></div>
+      <a class="btn btn-primary" id="mLink" target="_blank" rel="noopener" hidden><span>Visit live site</span></a>
+    </div>
+  </div>
+
+  <!-- Command palette -->
+  <div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Command menu" hidden>
+    <div class="palette-backdrop" data-pclose></div>
+    <div class="palette-box">
+      <input type="text" id="paletteInput" placeholder="Type a command or search…" autocomplete="off" aria-label="Search commands">
+      <ul id="paletteList" role="listbox"></ul>
+      <div class="palette-foot mono small"><span>↑↓ navigate</span><span>↵ select</span><span>esc close</span></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
